@@ -103,6 +103,15 @@
   .chapter-note p { color: var(--muted); font-size: 10px; }
   .chapter-note strong { display: block; color: var(--ink); font-weight: 500; margin-bottom: 3px; }
   .gallery-section { background: var(--paper-deep); }
+  .family-section { padding-bottom: 110px; }
+  .room-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px; padding: 38px 0; border-block: 1px solid var(--line); }
+  .room-pair article { display: flex; gap: 28px; align-items: flex-start; }
+  .room-number { font-family: var(--serif); font-size: 88px; line-height: 1; color: #78836b; }
+  .room-pair h3 { margin: 8px 0 15px; }
+  .room-pair p, .amenities p { color: var(--muted); font-size: 13px; }
+  .amenities { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding-top: 40px; }
+  .amenities article > span { font-size: 10px; color: #8a937c; }
+  .amenities h3 { font-size: 22px; margin: 15px 0 12px; }
   .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 40px; }
   .section-heading h2 { margin-top: 20px; }
   .section-intro { color: var(--muted); font-size: 12px; max-width: 330px; padding-bottom: 5px; }
@@ -255,6 +264,12 @@
     .hero-seal { top: 60%; left: -29px; width: 79px; height: 79px; }
     .hero-photo figcaption { font-size: 6px; bottom: 17px; }
     .hero-photo-note { flex-direction: row; font-size: 7px; }
+    .family-section { padding-bottom: 65px; }
+    .room-pair { grid-template-columns: 1fr; gap: 32px; padding-block: 28px; }
+    .room-number { font-size: 72px; min-width: 46px; }
+    .room-pair h3 { font-size: 25px; }
+    .amenities { grid-template-columns: 1fr 1fr; gap: 26px; padding-top: 30px; }
+    .amenities h3 { font-size: 21px; }
     .facts { grid-template-columns: 1fr 1fr; padding-block: 7px; }
     .facts div { padding: 20px 5px; }
     .facts div:nth-child(2) { border: none; }

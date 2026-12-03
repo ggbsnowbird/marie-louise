@@ -1,6 +1,6 @@
 # Marie-Louise — Les Sables-d’Olonne
 
-Site de présentation du projet de location saisonnière de la villa Marie-Louise, quartier Arago. Version préparatoire : réservations fermées et indexation désactivée.
+Site de présentation du projet de location saisonnière de la villa Marie-Louise, quartier Arago. Version préparatoire : formulaire de réservation non connecté et indexation désactivée.
 
 ## Développement
 
@@ -23,14 +23,14 @@ Dans Settings → Pages, sélectionner GitHub Actions comme source. Le workflow 
 ## Contenu et fonctionnalités
 
 - Galerie filtrable avec navigation au clavier et fenêtres natives accessibles.
-- Film original de 58 secondes, musique sans voix, photographies extraites du montage.
+- Film de présentation de 36 secondes, musique sans voix, photographies extraites du montage.
 - Préparation locale des dates et du nombre de voyageurs, validation des dates et copie d’un récapitulatif. Aucune réservation, disponibilité réelle, collecte ou transmission.
 - Menu mobile, FAQ, informations de confidentialité, respect de la préférence de réduction des animations.
 
-Les vues montrent la maison **avant rénovation**. Le montage source est `Marie_Louise_Prestige_Avec_Musique_1080p.mp4`, repris dans `public/media/marie-louise.mp4`. Les images et la musique restent soumises aux droits de leurs ayants droit. Le dépôt ne contient pas les documents privés du projet immobilier.
+Le montage original de 58 secondes est conservé dans `source-media/marie-louise-original.mp4`, hors des fichiers publiés. Le film du site, `public/media/marie-louise.mp4`, est un extrait de 36 secondes adapté au positionnement des séjours en famille. Les images et la musique restent soumises aux droits de leurs ayants droit. Le dépôt ne contient pas les documents privés du projet immobilier.
 
 ## Avant l’ouverture des réservations
 
-Confirmer l’adresse de contact publique, la date d’ouverture, le nombre maximal de voyageurs, les équipements réellement disponibles, les tarifs et les conditions. Ajouter les informations légales de l’exploitant et remplacer les images après travaux. Le formulaire actuel n’envoie rien : prévoir une intégration adaptée pour les demandes de séjour. Le statut de préparation et `noindex`/`robots.txt` sont intentionnels ; les retirer uniquement une fois le contenu validé et l’hébergement commercial choisi.
+Confirmer l’adresse de contact publique, la date d’ouverture, le nombre maximal de voyageurs, les équipements réellement disponibles, les tarifs et les conditions. Ajouter les informations légales de l’exploitant et préciser les couchages. Le formulaire actuel n’envoie rien : prévoir une intégration adaptée pour les demandes de séjour. Le statut de préparation et `noindex`/`robots.txt` sont intentionnels ; les retirer uniquement une fois le contenu validé et l’hébergement commercial choisi.
 
 Les principales informations éditoriales sont dans `index.html`, les styles dans `src/style.css`, les interactions dans `src/main.ts` et la logique des dates dans `src/stay.ts`.
