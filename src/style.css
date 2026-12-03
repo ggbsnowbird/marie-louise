@@ -15,6 +15,7 @@
   :root { --paper: #f7f4ed; --paper-deep: #eee9df; --ink: #263d34; --forest: #23473d; --forest-deep: #19392f; --muted: #656b60; --line: #d6d7ca; --accent: #b09a6b; --serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif; --sans: 'Avenir Next', Avenir, 'Segoe UI', sans-serif; }
   html { scroll-behavior: smooth; scroll-padding-top: 110px; }
   body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  body:has(dialog[open]) { overflow: hidden; }
   ::selection { background: #d4d8c6; color: var(--forest-deep); }
   :focus-visible { outline: 2px solid #977332; outline-offset: 5px; }
   h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
@@ -276,9 +277,10 @@
     .filters { gap: 6px; flex-wrap: wrap; }
     .filter { padding: 8px 12px; font-size: 9px; }
     .gallery-count { display: none; }
-    .gallery-grid { grid-template-columns: repeat(2,1fr); gap: 12px; }
+    .gallery-grid, .gallery-grid.is-filtered { grid-template-columns: repeat(2,1fr); gap: 12px; }
     .gallery-wide { grid-column: span 2; aspect-ratio: 1.3; }
     .gallery-card:not(.gallery-wide) { aspect-ratio: .85; }
+    .gallery-card:last-child { aspect-ratio: 1.3; }
     .gallery-caption { left: 12px; right: 12px; bottom: 14px; font-size: 20px; line-height: 1.15; }
     .gallery-caption small { font-size: 6px; margin-bottom: 8px; }
     .gallery-card:not(.gallery-wide) .expand-icon { display: none; }
