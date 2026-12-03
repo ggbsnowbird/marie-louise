@@ -18,6 +18,12 @@ Le serveur local utilise http://127.0.0.1:4321. Le répertoire `dist/` contient 
 
 ## Publication
 
+### Vercel
+
+Importer le dépôt `ggbsnowbird/marie-louise` dans le compte Vercel du propriétaire, avec la racine du dépôt comme Root Directory. `vercel.json` configure Vite, `npm run build` et le répertoire `dist`. Relier la branche `main` à la production ; les branches de travail bénéficient des prévisualisations Vercel. L’intégration GitHub déclenche ensuite les déploiements sans jeton Vercel dans le code ou dans le workflow GitHub. Les accès au compte Vercel et au dépôt doivent être autorisés lors du raccordement initial. `.vercel/` reste local et ignoré par Git.
+
+### GitHub Pages — option de prévisualisation initiale
+
 Dans Settings → Pages, sélectionner GitHub Actions comme source. Le workflow `.github/workflows/pages.yml` teste, compile et déploie chaque changement de `main`. Aucun secret applicatif n’est nécessaire. GitHub Pages est prévu ici pour la prévisualisation ; prévoir un hébergement adapté avant l’exploitation commerciale, conformément aux conditions de GitHub Pages.
 
 ## Contenu et fonctionnalités
